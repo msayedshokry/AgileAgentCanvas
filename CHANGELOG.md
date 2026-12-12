@@ -1,0 +1,80 @@
+# Changelog
+
+What changed in each release of [Agile Agent Canvas](https://marketplace.visualstudio.com/items?itemName=msayedshokry.agileagentcanvas). The newest release is first. Found a problem? [Open an issue](https://github.com/msayedshokry/AgileAgentCanvas/issues).
+
+## 0.6.6 (upcoming)
+
+- **Project rules.** Write the rules every skill and agent must follow, such as HIPAA, GDPR or your team's API conventions, or describe them and let your agent draft them. They're saved in an `AGENTS.md` section that every agent reads. On the board, the review step checks each card against the rules, and a card that breaks one can't move to Done. Its tile says which rule it broke, and a board filter lists those cards.
+- **Go-to-market skills.** Recent Signal, Positioning and Launch Plan, in a new Go-to-Market tab of Workflows.
+- **Shorter, clearer skills.** The core planning, implementation and test skills were rewritten to state their goal first and follow a short checklist.
+- **Jira from the board.** Create Jira issues for cards that have none, send changes back field by field, and see which cards differ from Jira.
+- **Agent and Workflow Builder.** New agents and workflows are saved in your project's output folder, and the memory of agents you build is shared with your team through git.
+- **Fixes:** skills read your settings again; plus fixes to Party Mode, Advanced Elicitation, the sprint scripts, sandboxed Claude Code, Agent Sessions, autopilots and the builders' quality reports.
+
+## 0.6.5 (2026-12-10)
+
+- The Canvas's AI buttons (Refine, Break down, Elicit, …) run on your own agent and open a **run page**. Answer the agent's questions in one click, allow a tool it was refused, or turn on **Speedy** to let it decide and list its assumptions at the end.
+- AAC skills and expert roles (Analyst, Product Manager, Architect, Developer and others) are available in Copilot Chat.
+- Replies continue the agent's own session on Claude Code, Copilot CLI, Pi, Codex and OpenCode, even after VS Code restarts.
+- Documents your AI sessions write appear on the Canvas, and Agent Sessions says what each run was.
+- Pick the model each agent runs with. Buttons show they're working and say why they failed.
+
+## 0.6.4 (2026-12-08)
+
+- **Send now:** message an agent while it's still running.
+- See what each card and epic cost in agent usage.
+- **Autopilots:** add ready-made agents that run on a schedule or on board events and run only the commands they list. Manage them under **Agents → Autopilots**.
+- Cards open as full pages, and every agent run has its own page showing what the agent did.
+- Card runs start on macOS again.
+
+## 0.6.3 (2026-12-05)
+
+- Watch an agent work from its card: each step on one line with what it returned, a **Chat | Terminal** switch, and a live terminal you can type into (now on by default).
+- Cards you drag to start are checked with your tests.
+
+## 0.6.2 (2026-12-02)
+
+- **Start from the code you have.** Open a repo and press one key: your agent reads it and drafts epics and ready stories for you to approve.
+- Faster saves that always match the artifact schemas.
+- GitHub Issues sync imports each issue once.
+
+## 0.6.1 (2026-12-01)
+
+- Agents on a team can ask their teammates questions.
+- Cards you drag to start now hear back from their agent.
+
+## 0.6.0 (2026-12-01)
+
+- **Agentic Kanban on any coding agent.** The board runs stories on the agent CLI you already have (Claude Code, Codex, Gemini CLI, Copilot CLI, OpenCode, Pi and more). Each card gets its own git branch, your tests run after every step, and nothing merges until you approve it. The extension keeps no API keys.
+- Follow, steer and undo each card's agent from its page. Agents can lead a team or work on their own.
+- **Traceability.** Project validation traces every requirement through stories and tests to code, with a traceability matrix, sign-offs, baselines and CI checks.
+
+## Earlier releases
+
+### 0.5 (June–July 2026)
+
+- **Ideas drawer** for capturing notes next to the canvas (0.5.7).
+- **Agentic Kanban auto-advance**: a card can move through its steps on its own, with a structured verdict at each step (0.5.5).
+- Visual plans: request changes with comments, then approve a plan to turn it into an epic with stories (0.5.5).
+- Agent teams, an agent-to-agent message bus, a run trace for every session and a first Kanban view (0.5.3).
+- A 3D view of your project's artifacts with search and filter, a redesigned mind map and a smaller webview bundle (0.5.1).
+- More reliable AI output: artifacts are always saved as JSON, and invalid JSON is repaired or retried (0.5.0).
+
+### 0.4 (March–June 2026)
+
+- Your own skill folders and skills from any git repository, in a Skill Catalogue (0.4.3).
+- `/help` suggests the right skill for what you describe (0.4.3).
+- Code knowledge graph (graphify) and AI usage tracking (Codeburn) integrations (0.4.2, 0.4.4).
+- **Jira Cloud**: fetch epics and stories and sync them back (0.4.1).
+- One status field per artifact and more reliable saves (0.4.0, 0.4.1).
+
+### 0.3 (March 2026)
+
+- Review and audit workflows: security audit, scope review, design review, verification loop, end-to-end testing and more (0.3.7, 0.3.9).
+- Acceptance criteria with progress on story cards, and a tabbed story page for tasks, tests and criteria (0.3.5).
+- Each story and epic saved in its own file (0.3.2, 0.3.6).
+- Test-case tracking, visible artifact IDs on cards and a rewritten canvas export (0.3.3, 0.3.7, 0.3.8).
+
+### 0.2 (March 2026)
+
+- First release on the Marketplace (0.2.1): the visual canvas and AI-guided planning workflows inside VS Code.

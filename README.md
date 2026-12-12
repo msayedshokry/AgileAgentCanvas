@@ -12,4 +12,4 @@ A VS Code extension: start from the code you have or from an idea, get a board o
 
 ## About this repository
 
-This repository holds the images shown on the Marketplace page and the public issue tracker. The extension's source is not published here.
+This repository holds the [changelog](CHANGELOG.md), the images shown on the Marketplace page and the public issue tracker. The extension's source is not published here.
