@@ -2,6 +2,16 @@
 
 What changed in each release of [Agile Agent Canvas](https://marketplace.visualstudio.com/items?itemName=msayedshokry.agileagentcanvas). The newest release is first. Found a problem? [Open an issue](https://github.com/msayedshokry/AgileAgentCanvas/issues).
 
+## 0.6.7 (2026-12-12)
+
+- **A fresh Marketplace page** with new screenshots and a quick visual tour.
+- **Faster, roomier card tabs.** A card opens faster and uses the whole editor width, with its sections in two columns.
+- **Plan view facelift.** Shorter story cards, progress bars on each lane, and lanes that grow to fit an expanded card.
+- **Loading spinners** instead of an empty board while a project loads.
+- **Answer agents in one click.** The Inbox, card page and Thread view show what an agent asks, with its likely answers as buttons, and your answer reaches the run.
+- **Next Up in the Inbox** says what each item is missing.
+- The Codeburn spend tracker was removed; card runs still show their own token use.
+
 ## 0.6.6 (2026-12-12)
 
 - **Project rules.** Write the rules every skill and agent must follow, such as HIPAA, GDPR or your team's API conventions, or describe them and let your agent draft them. They're saved in an `AGENTS.md` section that every agent reads. On the board, the review step checks each card against the rules, and a card that breaks one can't move to Done. Its tile says which rule it broke, and a board filter lists those cards.
