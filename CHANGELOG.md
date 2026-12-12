@@ -9,7 +9,7 @@ What changed in each release of [Agile Agent Canvas](https://marketplace.visuals
 - **Shorter, clearer skills.** The core planning, implementation and test skills were rewritten to state their goal first and follow a short checklist.
 - **Jira from the board.** Create Jira issues for cards that have none, send changes back field by field, and see which cards differ from Jira.
 - **Agent and Workflow Builder.** New agents and workflows are saved in your project's output folder, and the memory of agents you build is shared with your team through git.
-- **Fixes:** skills read your settings again; plus fixes to Party Mode, Advanced Elicitation, the sprint scripts, sandboxed Claude Code, Agent Sessions, autopilots and the builders' quality reports.
+- **Fixes:** skills read your settings again and Teach Me Testing starts again; plus fixes to Party Mode, Advanced Elicitation, the sprint scripts, sandboxed Claude Code, Agent Sessions, autopilots and the builders' quality reports.
 
 ## 0.6.5 (2026-12-10)
 
