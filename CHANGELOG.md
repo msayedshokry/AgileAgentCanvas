@@ -2,7 +2,7 @@
 
 What changed in each release of [Agile Agent Canvas](https://marketplace.visualstudio.com/items?itemName=msayedshokry.agileagentcanvas). The newest release is first. Found a problem? [Open an issue](https://github.com/msayedshokry/AgileAgentCanvas/issues).
 
-## 0.6.6 (upcoming)
+## 0.6.6 (2026-12-12)
 
 - **Project rules.** Write the rules every skill and agent must follow, such as HIPAA, GDPR or your team's API conventions, or describe them and let your agent draft them. They're saved in an `AGENTS.md` section that every agent reads. On the board, the review step checks each card against the rules, and a card that breaks one can't move to Done. Its tile says which rule it broke, and a board filter lists those cards.
 - **Go-to-market skills.** Recent Signal, Positioning and Launch Plan, in a new Go-to-Market tab of Workflows.
