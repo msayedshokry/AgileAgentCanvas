@@ -12,4 +12,4 @@ A VS Code extension: start from the code you have or from an idea, get a board o
 
 ## Where's the source?
 
-The development repository is private for now while I clean it up. The extension stays free, and released versions remain under the [MIT license](LICENSE). This repository has the [changelog](CHANGELOG.md), the public issue tracker and the Marketplace images. Bug reports and ideas are welcome here.
+The development repository is private for now while I clean it up. The extension is free to use, and every released version keeps the license it shipped with: [MIT](LICENSE), with Project rules under [its own terms](ee/LICENSE.md). This repository has the [changelog](CHANGELOG.md), the public issue tracker and the Marketplace images. Bug reports and ideas are welcome here.
