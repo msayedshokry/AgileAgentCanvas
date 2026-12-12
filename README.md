@@ -10,6 +10,6 @@ A VS Code extension: start from the code you have or from an idea, get a board o
 
 [Open an issue](https://github.com/msayedshokry/AgileAgentCanvas/issues) in this repository. Please include your VS Code version, the extension version, your OS, and the agent CLI you use (Claude Code, Codex, Gemini CLI, …).
 
-## About this repository
+## Where's the source?
 
-This repository holds the [changelog](CHANGELOG.md), the images shown on the Marketplace page and the public issue tracker. The extension's source is not published here.
+The development repository is private for now while I clean it up. The extension stays free, and released versions remain under the [MIT license](LICENSE). This repository has the [changelog](CHANGELOG.md), the public issue tracker and the Marketplace images. Bug reports and ideas are welcome here.
