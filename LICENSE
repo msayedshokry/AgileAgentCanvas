@@ -1,21 +1,35 @@
-MIT License
+# Agile Agent Canvas License
 
-Copyright (c) 2026 Mohamed Sayed
+Copyright (c) 2026 Mohamed Sayed. All rights reserved, except as granted below.
 
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
+This license covers Agile Agent Canvas (the "Software"): the VS Code extension
+and every file in it, except third-party components, which remain under their
+own licenses (listed in the NOTICE file).
 
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
+1. **Use.** You may install and use the Software free of charge, for any
+   purpose, including at work and for commercial projects, on any number of
+   machines.
+2. **Your work.** Boards, documents, code and anything else you create with the
+   Software are yours. The Software claims no rights in them.
+3. **Files copied into your project.** Skills, agent definitions, templates and
+   other files the Software writes into your workspace may be edited, committed
+   and shared within your team or organization for use with the Software.
+4. **Restrictions.** Except as allowed above or by applicable law despite this
+   limitation, you may not:
+   - sell, rent, sublicense or redistribute the Software or any part of it
+     (point others to the official Visual Studio Marketplace listing instead);
+   - modify, decompile or reverse engineer the Software, or create works
+     derived from it;
+   - remove or change this notice or any other copyright notice in it.
+5. **Future versions.** These terms may change in a future version. A change is
+   announced in the README and the changelog before it takes effect.
+6. **Termination.** If you break these terms, your rights under them end
+   automatically.
+7. **No warranty.** THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY
+   KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF
+   MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO
+   EVENT SHALL THE COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+   LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+   OUT OF OR IN CONNECTION WITH THE SOFTWARE OR ITS USE.
 
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
+For questions, open an issue at https://github.com/msayedshokry/AgileAgentCanvas/issues.

@@ -2,6 +2,16 @@
 
 What changed in each release of [Agile Agent Canvas](https://marketplace.visualstudio.com/items?itemName=msayedshokry.agileagentcanvas). The newest release is first. Found a problem? [Open an issue](https://github.com/msayedshokry/AgileAgentCanvas/issues).
 
+## 0.6.8 (2026-12-13)
+
+- **Watch cards appear while an agent works.** AI run pages open beside the canvas, and the cards a run creates or changes show up as the agent writes them, marked New or Updated, with the canvas following each new one. The run page lists the cards so far; click one to see it on the canvas. Prefer the old way? Switch off **Runs beside** in the canvas bar.
+- **A minimap that matches the canvas.** It shows the lanes and cards as drawn, with a clear box for the part you're looking at, and hides or shows with M.
+- **Tidier Plan view.** Lanes pack their cards without gaps or overlap, empty lanes shrink, and a lane whose cards sit under collapsed cards says so, with a button to show them. On a narrow canvas the shortcuts and zoom bars fold into small chips.
+- **Cards open where you expect.** A card picked in the Artifacts tree, Next Up or search opens in the view you used last, and the Plan view moves to it, even past a filter or a collapsed card. Each view opens in one tab only.
+- **Documents read like documents.** Research, brainstorming and other Markdown a session wrote open as a formatted page with an outline.
+- **Turn This Repo into a Board** shows its draft on a page with Create and Discard, and lists what it created.
+- **License:** still free to use for any purpose, including at work; redistributing or modifying the extension is no longer allowed. Versions up to 0.6.7 keep their MIT license.
+
 ## 0.6.7 (2026-12-12)
 
 - **A fresh Marketplace page** with new screenshots and a quick visual tour.
