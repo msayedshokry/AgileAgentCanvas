@@ -2,6 +2,19 @@
 
 What changed in each release of [Agile Agent Canvas](https://marketplace.visualstudio.com/items?itemName=msayedshokry.agileagentcanvas). The newest release is first. Found a problem? [Open an issue](https://github.com/msayedshokry/AgileAgentCanvas/issues).
 
+## 0.6.9 (2026-12-14)
+
+- **Connect your own agent to the board.** Connect an Agent gives Claude Code, Codex or Cursor started outside VS Code the board tools a card run has: read a card, leave notes, ask you, propose cards. Copy one setup line; revoke it any time.
+- **Work on the board from any agent.** Tell Other Agents About This Board adds a short section to AGENTS.md so Claude Code, Codex, Cursor or a cloud session know where the board is, what to pick up and how to check their changes. A new guide covers the rest.
+- **Antigravity CLI.** Pick Google's Antigravity CLI as the agent for your cards, with its own models and sign-in.
+- **Commit a run's work in one click.** A finished Canvas AI run page has **Commit changes**: it commits only the files that run changed, with a suggested message you can edit. A board you just drafted from a repo has **Commit the new board**, and Turn This Repo into a Board lets you choose which agent and model draft it.
+- **Diagrams on any card.** A Diagram button draws a card as an interactive map in its tab. Click a part to open its code, follow what it reaches, and export SVG or PNG.
+- **Code Health, architecture drift and branch walkthroughs.** Find import loops, hub files and complex code that changes often, and turn them into tech-debt stories without AI; compare your Architecture card with the code; draw what a branch changed and get a PR summary.
+- **Security on the board.** Each story's review checks its change for security. A high or critical finding keeps the story out of Done until a review finds it fixed, and the canvas, the board and the epic pages show which stories have one.
+- **Leaner code and better reviews.** Agents follow the Ponytail rules (the smallest change that fully solves the task), stories and epics get **Ponytail Review**, and reviews get the change you name (a pull request, a branch, a commit), even when it is long.
+- **Runs wait only when your agent asks.** Every reply ends with a short status line, so a finished run is never left waiting because of how it was worded, and the agent's suggested answers become buttons.
+- **Easier to read.** Coloured and dim text across the canvas, board and run pages now reads clearly in light, dark and high-contrast themes.
+
 ## 0.6.8 (2026-12-13)
 
 - **Watch cards appear while an agent works.** AI run pages open beside the canvas, and the cards a run creates or changes show up as the agent writes them, marked New or Updated, with the canvas following each new one. The run page lists the cards so far; click one to see it on the canvas. Prefer the old way? Switch off **Runs beside** in the canvas bar.
