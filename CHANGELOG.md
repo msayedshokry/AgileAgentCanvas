@@ -2,6 +2,13 @@
 
 What changed in each release of [Agile Agent Canvas](https://marketplace.visualstudio.com/items?itemName=msayedshokry.agileagentcanvas). The newest release is first. Found a problem? [Open an issue](https://github.com/msayedshokry/AgileAgentCanvas/issues).
 
+## 0.6.10 (2026-12-14)
+
+- **Resume when your agent's usage limit resets.** A card stopped by its agent's usage limit says when the limit resets and offers **Resume at reset**. The planned resume survives a VS Code restart. A run that stops on an error now names the cause and its fix.
+- **Diagrams look like the rest of the Canvas,** follow your VS Code theme, and gain two kinds: timelines (what happened when) and waterfalls (where time went in a request or a run). Pressing Diagram on a card that has one opens it.
+- **A tidier Discovery lane.** AI sessions and the documents they wrote fold into one Sessions and one Documents card, in the lanes and the mind map. A card's diagrams show as chips on that card.
+- **Hide what you no longer need.** Hide a session or document from the canvas; its files stay. Bring it back with "N hidden · Show" or **Show Hidden Canvas Items**.
+
 ## 0.6.9 (2026-12-14)
 
 - **Connect your own agent to the board.** Connect an Agent gives Claude Code, Codex or Cursor started outside VS Code the board tools a card run has: read a card, leave notes, ask you, propose cards. Copy one setup line; revoke it any time.
