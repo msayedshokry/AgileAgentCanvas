@@ -9,7 +9,7 @@ What changed in each release of [Agile Agent Canvas](https://marketplace.visuals
 - **Canvas AI runs and autopilots wait for the reset too.** A Refine or Help run stopped by a limit offers **Resume at reset**, also after VS Code restarts; an autopilot runs again after the reset.
 - **See what is running.** A new status-bar item shows how many runs are going and how many wait for a reset, each opening its card or run page.
 - **Diagram from the board,** and a diagram tells you when its card changed since it was drawn, with **Redraw**.
-- **A tidier canvas.** Sessions are titled by what you asked, documents can start a new run, and you can pin sessions and documents or show older ones.
+- **A tidier canvas.** Sessions are titled by what you asked (their buttons show when you point at a row, so the title is not cut short), documents can start a new run, and you can pin sessions and documents or show older ones.
 - **Steadier board.** Moving a card right after an agent run no longer fails, and a review that sends a card back from Done always does.
 
 ## 0.6.10 (2026-12-14)
