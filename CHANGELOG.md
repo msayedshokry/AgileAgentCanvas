@@ -2,6 +2,16 @@
 
 What changed in each release of [Agile Agent Canvas](https://marketplace.visualstudio.com/items?itemName=msayedshokry.agileagentcanvas). The newest release is first. Found a problem? [Open an issue](https://github.com/msayedshokry/AgileAgentCanvas/issues).
 
+## 0.6.11 (2026-12-16)
+
+- **Usage limits, handled.** The board reads your agent's own limit signal, so a spent limit is caught at once. While auto-advance waits for a reset, the board says when it resumes, and a card on a spent agent waits with **Start at reset** or **Start now** before it even starts.
+- **Run on another agent.** A card stopped by a usage limit can run once on another installed agent instead of waiting; name a fallback agent in settings and auto-advance hands limited cards to it by itself. The board keeps its own agent.
+- **Canvas AI runs and autopilots wait for the reset too.** A Refine or Help run stopped by a limit offers **Resume at reset**, also after VS Code restarts; an autopilot runs again after the reset.
+- **See what is running.** A new status-bar item shows how many runs are going and how many wait for a reset, each opening its card or run page.
+- **Diagram from the board,** and a diagram tells you when its card changed since it was drawn, with **Redraw**.
+- **A tidier canvas.** Sessions are titled by what you asked, documents can start a new run, and you can pin sessions and documents or show older ones.
+- **Steadier board.** Moving a card right after an agent run no longer fails, and a review that sends a card back from Done always does.
+
 ## 0.6.10 (2026-12-14)
 
 - **Resume when your agent's usage limit resets.** A card stopped by its agent's usage limit says when the limit resets and offers **Resume at reset**. The planned resume survives a VS Code restart. A run that stops on an error now names the cause and its fix.
