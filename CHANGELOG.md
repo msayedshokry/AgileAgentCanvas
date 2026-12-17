@@ -2,15 +2,22 @@
 
 What changed in each release of [Agile Agent Canvas](https://marketplace.visualstudio.com/items?itemName=msayedshokry.agileagentcanvas). The newest release is first. Found a problem? [Open an issue](https://github.com/msayedshokry/AgileAgentCanvas/issues).
 
-## 0.6.11 (2026-12-16)
+## 0.6.11 (2026-12-17)
 
+- **Find anything, see what you can do.** **Go to Anything** (Ctrl+Alt+G, or Ctrl+K on the canvas) finds any card, document, diagram or recent run by id, title or path; type **>** for actions. **What Can I Do Here?** lists the actions that fit where you are and the card you have open.
+- **An easier start.** **Try It in 3 Clicks** loads a sample board and runs one story on your agent. The empty canvas names your agent and offers to start from your repo or an idea. **Set Up Agents** builds a starter team (Dev, Reviewer, Tester) on the agent CLIs you have installed, and **Initialize git here…** sets up a folder that has no repository yet, warning about files that look like secrets.
+- **A faster board.** Move around and act on cards from the keyboard (press **?** for the shortcuts). Select several cards to start, assign or move them at once. **Run next N** runs ready stories one after another, each once the one before is approved, with **Stop chain**. A **Board Settings** page and **Careful / Balanced / Hands-off** presets put the main settings in one place.
+- **Know who is working and how long it takes.** Runs show the agent's face and name. Buttons and card pages say how long a run usually takes and what it costs on your agent. Connected agents show a dot on the cards they are working on, and Connect an Agent checks that the connection works.
+- **Stay in the loop.** You get a notification when a run finishes while VS Code is in the background, and a summary when a `git pull` brings board changes. A card resumed after a usage limit tells you how it ended. You get a heads-up when an agent is close to its limit, with the option to pick a fallback agent.
+- **Documents that follow the work.** Drag research or a diagram onto a story or epic, or tick it under **Read first…** on the card's page, and that card's agent runs read it first. A story also reads its epic's documents.
+- **What changed since the last run.** A card page shows which fields changed after its last run, and what each one was and is now, with **Run again**. A diagram names what changed on its card, and **Redraw N stale** redraws all outdated diagrams in one run.
+- **A tidier Discovery lane.** **Use** on a document suggests what to ask, and remembers what you typed. You can rename sessions, hide older items, and filter long lists (press **/**). Sessions are titled by what you asked (their buttons show when you point at a row, so the title is not cut short), documents can start a new run, and you can pin sessions and documents or show older ones.
+- **Steadier.** Agent CLIs installed while VS Code is open show up without a restart. A card opened while VS Code is in the background no longer waits on its spinner. An optional setting commits a story's changes when it reaches Done. Moving a card right after an agent run no longer fails, and a review that sends a card back from Done always does.
 - **Usage limits, handled.** The board reads your agent's own limit signal, so a spent limit is caught at once. While auto-advance waits for a reset, the board says when it resumes, and a card on a spent agent waits with **Start at reset** or **Start now** before it even starts.
 - **Run on another agent.** A card stopped by a usage limit can run once on another installed agent instead of waiting; name a fallback agent in settings and auto-advance hands limited cards to it by itself. The board keeps its own agent.
 - **Canvas AI runs and autopilots wait for the reset too.** A Refine or Help run stopped by a limit offers **Resume at reset**, also after VS Code restarts; an autopilot runs again after the reset.
 - **See what is running.** A new status-bar item shows how many runs are going and how many wait for a reset, each opening its card or run page.
 - **Diagram from the board,** and a diagram tells you when its card changed since it was drawn, with **Redraw**.
-- **A tidier canvas.** Sessions are titled by what you asked (their buttons show when you point at a row, so the title is not cut short), documents can start a new run, and you can pin sessions and documents or show older ones.
-- **Steadier board.** Moving a card right after an agent run no longer fails, and a review that sends a card back from Done always does.
 
 ## 0.6.10 (2026-12-14)
 
