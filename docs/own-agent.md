@@ -46,6 +46,15 @@ The page lists each connected agent with when it last used the board and the car
 
 The tools work on this computer while the project is open in VS Code. When it isn't, they answer that Agile Agent Canvas isn't running; open the project and try again. The setup points to `.agileagentcanvas/board-mcp.cjs` (git-ignored, kept current by the extension), so it keeps working after VS Code restarts or the extension updates. Cloud sessions can't reach it.
 
+## Answer the board from a chat app
+
+**Agile Agent Canvas: Link a Chat App** (or **Link a Chat App…** on the Connect an Agent page) gives your chat app the Inbox instead of the card tools: `board_waiting` lists what agents wait on (questions, approvals), `board_answer` and `board_approve` act on one item, `board_status` gives the board at a glance. The chat app asks you before it answers or approves, and each item is acted on once.
+
+- **Claude Code or Claude Desktop on this computer:** copies a `claude mcp add aac_inbox …` line that works for one day while the project is open. It shows under **Chat apps** on the Connect an Agent page; **Revoke** cuts it off.
+- **Claude on the web or your phone (preview):** needs a relay that forwards the chat app's calls to this VS Code. There is no hosted relay yet, so this is for trying a relay you run yourself. Claude adds it as a custom connector; ChatGPT needs a Business plan and works on the web only. The page shows the relay's address with **Unlink**.
+
+The chat app's model reads the questions and card titles it is shown, never your code.
+
 ## 5. Back in VS Code
 
 Changes made outside VS Code show up on their own: when the board's files change on disk and nothing is unsaved in the editor, the canvas and the board reload (setting `agileagentcanvas.autoReloadExternalChanges`). Run results, the Done gate and the Problems panel then read the new state.

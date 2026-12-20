@@ -2,6 +2,16 @@
 
 What changed in each release of [Agile Agent Canvas](https://marketplace.visualstudio.com/items?itemName=msayedshokry.agileagentcanvas). The newest release is first. Found a problem? [Open an issue](https://github.com/msayedshokry/AgileAgentCanvas/issues).
 
+## 0.6.12 (2026-12-20)
+
+- **Plan to a goal.** Pick a goal your project states (a success criterion, the vision, an open epic) or type one, and the board's agent works out which cards it needs and in what order. **Why this order** explains the plan: where to start, what to watch out for, and each step's size and risk. A story that isn't ready yet gets a "prepare for development" step, so a plan always has something to start.
+- **Goals on the board and canvas.** A goal chip names the goal you focus on and its progress, starts its next step, and dims or hides the cards outside it. Right-click a board or canvas card to add it to a goal or plan one from it.
+- **The Floor.** A new view shows your agents as small people at work in a pixel-art world: a card run walks its agent to a desk, tool calls show as icons, and a question raises a red light you can answer from. Switch worlds, describe a new one and let your agent build it, or **Present** the Floor full size on a second screen.
+- **Budgets and long sessions.** Give each agent a budget over 5 hours, a day or a week; runs are told what is left, warned near the cap and stopped at it. Claude Code agents can set where their conversation is summarised, and cost estimates now price each Claude model at its own rate.
+- **Clearer conversations.** Run and card pages read as questions and answers, use more of a wide window, show tables and code properly, and offer **Jump to latest**. **Send now** gives the agent a message while it works. Code blocks, answers and step output copy with one click.
+- **Link a Chat App.** Claude Code or Claude Desktop on this computer can list what your agents are waiting on and answer or approve it for you.
+- **Steadier.** Help runs the skill you ask for in the same conversation; an answer shows once, not twice; a question an agent waits on stays in the Inbox; graph updates no longer run during a whole agent session or open the Output panel; and a story whose agent stopped tracking a file is no longer failed by its review every round.
+
 ## 0.6.11 (2026-12-17)
 
 - **Find anything, see what you can do.** **Go to Anything** (Ctrl+Alt+G, or Ctrl+K on the canvas) finds any card, document, diagram or recent run by id, title or path; type **>** for actions. **What Can I Do Here?** lists the actions that fit where you are and the card you have open.
