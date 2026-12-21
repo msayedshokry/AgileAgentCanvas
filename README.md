@@ -6,8 +6,6 @@ builds it on its own branch, runs your tests, and waits for your approval.</p>
 
 <p align="center">
   <a href="https://marketplace.visualstudio.com/items?itemName=msayedshokry.agileagentcanvas"><img alt="Install from the VS Code Marketplace" src="https://img.shields.io/badge/VS%20Code-Install-007ACC?logo=visualstudiocode&logoColor=white"></a>
-  <a href="https://marketplace.visualstudio.com/items?itemName=msayedshokry.agileagentcanvas"><img alt="Installs" src="https://img.shields.io/visual-studio-marketplace/i/msayedshokry.agileagentcanvas?label=installs"></a>
-  <a href="https://marketplace.visualstudio.com/items?itemName=msayedshokry.agileagentcanvas&ssr=false#review-details"><img alt="Rating" src="https://img.shields.io/visual-studio-marketplace/r/msayedshokry.agileagentcanvas?label=rating"></a>
   <img alt="No API keys" src="https://img.shields.io/badge/API%20keys-none%20needed-f9e2af">
 </p>
 
