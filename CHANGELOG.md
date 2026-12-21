@@ -2,6 +2,12 @@
 
 What changed in each release of [Agile Agent Canvas](https://marketplace.visualstudio.com/items?itemName=msayedshokry.agileagentcanvas). The newest release is first. Found a problem? [Open an issue](https://github.com/msayedshokry/AgileAgentCanvas/issues).
 
+## 0.6.13 (2026-12-21)
+
+- **Try It in 3 Clicks finishes a story.** The sample project has a small starter story that needs nothing else, so the agent Try It starts can build it, test it and end COMPLETED in about a minute. Before, it picked a story that depended on code the sample doesn't have, and the agent always stopped there.
+- **No blank wait.** Try It opens the started story's card as soon as the sample loads, instead of showing nothing while it checks your agent.
+- **Fewer refusals in safe mode.** A sandboxed agent that can't run the project's tests is told up front that the board runs them after its run, so it no longer tries and fills the run page with refusals.
+
 ## 0.6.12 (2026-12-20)
 
 - **Plan to a goal.** Pick a goal your project states (a success criterion, the vision, an open epic) or type one, and the board's agent works out which cards it needs and in what order. **Why this order** explains the plan: where to start, what to watch out for, and each step's size and risk. A story that isn't ready yet gets a "prepare for development" step, so a plan always has something to start.
