@@ -9,7 +9,7 @@ builds it on its own branch, runs your tests, and waits for your approval.</p>
   <img alt="No API keys" src="https://img.shields.io/badge/API%20keys-none%20needed-f9e2af">
 </p>
 
-![The Agents board: an Inbox, epic progress in the sidebar, and stories across Backlog, In Progress and Done, each worked by a coding agent](images/agentic-kanban.png)
+![A 26-second run: Try It in 3 Clicks loads the sample board, Claude Code picks up a ready story, writes the code and its tests in a sandbox, and the card ends COMPLETED](images/demo.gif)
 
 ## Why people use it
 
@@ -25,6 +25,8 @@ builds it on its own branch, runs your tests, and waits for your approval.</p>
 3. Drag a story to **In Progress** and watch your agent work it.
 
 No repo handy? **Try It in 3 Clicks** loads a sample project and runs one story for you.
+
+![The Agents board: an Inbox, epic progress in the sidebar, and stories across Backlog, In Progress and Done, each worked by a coding agent](images/agentic-kanban.png)
 
 ![The Floor: the agents drawn as pixel art at their desks, one asking a question you can answer from the card](images/floor.png)
 
