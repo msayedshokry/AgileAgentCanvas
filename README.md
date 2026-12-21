@@ -9,7 +9,7 @@ builds it on its own branch, runs your tests, and waits for your approval.</p>
   <img alt="No API keys" src="https://img.shields.io/badge/API%20keys-none%20needed-f9e2af">
 </p>
 
-![A 26-second run: Try It in 3 Clicks loads the sample board, Claude Code picks up a ready story, writes the code and its tests in a sandbox, and the card ends COMPLETED](images/demo.gif)
+![A 22-second run: Try It in 3 Clicks loads the sample board, Claude Code picks up a ready story, writes the code and its tests in a sandbox, and the card ends COMPLETED](images/demo.gif)
 
 ## Why people use it
 
