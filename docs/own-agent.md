@@ -2,6 +2,8 @@
 
 The board is plain JSON in your project (`.agileagentcanvas-context/` by default), so any coding agent can work on it: Claude Code or Codex in a terminal, Cursor, OpenCode, a cloud session. This page shows how to point that agent at the board and keep its changes valid. You don't need VS Code open while the agent works (except for the optional board tools in step 4).
 
+To have the board start your agent instead, pick **Custom command** on the agent chip and set `agileagentcanvas.agents.customCommand` in your user settings, for example `my-agent run --file {promptFile}`.
+
 ## 1. Tell your agents about the board
 
 Run **Agile Agent Canvas: Tell Other Agents About This Board** in VS Code once. It adds a section to `AGENTS.md` that tells an agent:

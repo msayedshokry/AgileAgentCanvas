@@ -2,6 +2,20 @@
 
 What changed in each release of [Agile Agent Canvas](https://marketplace.visualstudio.com/items?itemName=msayedshokry.agileagentcanvas). The newest release is first. Found a problem? [Open an issue](https://github.com/msayedshokry/AgileAgentCanvas/issues).
 
+## 0.6.14 (2026-12-25)
+
+- **Message a working agent without stopping it.** With Claude Code, **Send now** reaches the agent at its next step, and the page shows when it has read it. It works on cards, Canvas runs and in the chat.
+- **Comment on an agent's work.** Press the **+** beside a line of a change, or select text in a document, a card or a reply. Collect your comments and send them to the agent together. A card on its own branch now lists the files it changed, also while the agent works.
+- **Chat with the agent anywhere.** A floating chat window opens over Plan, Thread and Agents with the speech bubble at the top or Ctrl+Shift+A. Earlier chats are kept, and one click makes a message about the card you selected.
+- **See why runs fail.** **Agents → Usage** shows how many runs failed and why, which agents it hit, and the fix beside it: sign in, switch agent, or what to change.
+- **Five more agents, or bring your own.** Grok CLI, Kimi Code, Qwen Code, Factory Droid and Kiro CLI can run your board, chat and Canvas actions. For any other agent CLI, pick **Custom command** and type its command.
+- **One clean look.** Plan, Thread and Agents share one top bar and the same text sizes, corners and labels. Canvas cards show their status, what blocks them and their next step; point at the foot of a card for the rest. Connection lines show for the card you point at.
+- **Calmer boards and card pages.** Column icons fill as work moves on, and colour on a card means its state. A card's page starts with its state, what blocks it and your next step; the rest folds to one line each until something needs you.
+- **Stopped means stopped.** **Stop All Agents** now also ends Canvas runs, chat answers and plans being written. A run you stop says so on its card and is never retried by itself.
+- **Failures show at once.** When an agent is signed out, missing or crashes, its card stops within seconds and says why, with the fix, instead of looking busy for up to 15 minutes.
+- **Refused means not merged.** When the board won't let an approved card into Done, its code stays on its own branch until the card gets there. If the card's text or its branch changed since the review, it is reviewed again first.
+- **Steadier.** A new card is no longer lost, and a card no longer gets stuck, when the board reloads at that moment. A card's next step waits for the last agent to finish. Approved cards survive a short GitHub outage, and Canvas actions save their result where the card shows it.
+
 ## 0.6.13 (2026-12-21)
 
 - **Try It in 3 Clicks finishes a story.** The sample project has a small starter story that needs nothing else, so the agent Try It starts can build it, test it and end COMPLETED in about a minute. Before, it picked a story that depended on code the sample doesn't have, and the agent always stopped there.

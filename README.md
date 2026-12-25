@@ -1,7 +1,7 @@
 <h1 align="center">Agile Agent Canvas</h1>
 
 <p align="center"><b>A kanban board in VS Code where your coding agent works each card.</b><br>
-Claude Code, Codex, Gemini CLI, Copilot, Cursor CLI, OpenCode, Pi or Aider picks up a story,<br>
+Claude Code, Codex, Gemini CLI, Copilot, Cursor CLI, OpenCode, Pi, Aider, Grok, Kimi Code, Qwen Code, Factory Droid or Kiro picks up a story,<br>
 builds it on its own branch, runs your tests, and waits for your approval.</p>
 
 <p align="center">
